@@ -23,6 +23,6 @@ else
   fi
 fi
 EOS
-chmod uog+rw $FN
+chmod uog+rwx $FN
 $FN
 ~~~
