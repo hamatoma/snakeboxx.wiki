@@ -16,10 +16,9 @@ else
   else
     git clone $URL
     cd snakeboxx
-    export PYTHONPATH=/usr/share/snakeboxx
-    python3 app/DirApp.py -v4 install
-    python3 app/TextApp.py -v4 install
-    python3 app/OperatingSystemApp.py -v4 install
+    ./snake_install.sh DirApp
+    ./snake_install.sh TextApp
+    ./snake_install.sh OperatingSystemApp
   fi
 fi
 EOS
