@@ -16,9 +16,9 @@ else
   else
     git clone $URL
     cd snakeboxx
-    ./snake_install.sh DirApp
-    ./snake_install.sh TextApp
-    ./snake_install.sh OperatingSystemApp
+    bash snake_install.sh DirApp
+    bash snake_install.sh TextApp
+    bash snake_install.sh OperatingSystemApp
   fi
 fi
 EOS
